@@ -1,12 +1,10 @@
-# Gemini Frontend Clone - Kuvaka Tech Assignment
+# Gemini-Style AI Chat App    
 
 A fully functional, responsive, and visually appealing frontend for a Gemini-style conversational AI chat application built with Next.js 15, featuring OTP authentication, chatroom management, AI messaging, and modern UX/UI patterns.
 
 ## 🚀 Live Demo
 
-**Live URL:** [https://gemini-clone.vercel.app](https://gemini-clone.vercel.app)
-
-**GitHub Repository:** [https://github.com/YashBhakhar/gemini-clone](https://github.com/YashBhakhar/gemini-clone)
+**Live URL:** [https://gemini-clone-woad-pi.vercel.app](https://gemini-clone-woad-pi.vercel.app)
 
 ## 📋 Project Overview
 
@@ -252,20 +250,6 @@ No environment variables required for demo functionality. All features work with
 - Verify toast notifications for all actions
 - Test keyboard navigation and accessibility
 
-## 📱 Screenshots
-
-### Desktop View
-- Login screen with country selection
-- Dashboard with chatroom grid
-- Chat interface with AI responses
-- Dark mode demonstration
-
-### Mobile View
-- Responsive login form
-- Mobile-optimized chat interface
-- Touch-friendly navigation
-- Adaptive layouts
-
 ## 🔮 Future Enhancements
 
 - **Real-time WebSocket integration**
@@ -276,37 +260,5 @@ No environment variables required for demo functionality. All features work with
 - **Push notifications**
 - **Advanced AI model integration**
 
-## 👨‍💻 Developer Information
-
-**Assignment:** Gemini Frontend Clone - Kuvaka Tech  
-**Developer:** [Yash Bhar]  
-**Email:** [bhakharyash44@gmail.com]  
-**Submission Date:** [14/7/2025]  
-**Development Time:** 48 hours
-
-## 📄 License
-
-This project is created as part of a technical assignment for Kuvaka Tech and is for demonstration purposes only.
-
----
-
 **Note:** This is a frontend-only implementation with simulated backend functionality. All data is stored locally and resets on browser cache clear.
 ```
-
-This README file includes all the requirements specified in your assignment PDF:
-
-✅ **Project overview and live link**  
-✅ **Setup and run instructions**  
-✅ **Folder/component structure explanation**  
-✅ **Implementation details for throttling, pagination, infinite scroll, and form validation**  
-✅ **Screenshots section (you can add actual screenshots)**  
-✅ **Comprehensive documentation**  
-✅ **Professional formatting**
-
-Remember to:
-1. Replace placeholder URLs with your actual deployment and GitHub links
-2. Add your actual name and contact information
-3. Include actual screenshots of your application
-4. Update the submission date
-
-This README demonstrates the thoroughness and professionalism expected for the Kuvaka Tech assignment!
